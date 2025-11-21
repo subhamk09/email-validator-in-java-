@@ -1,0 +1,6 @@
+// Student email list - 2025 batch
+
+add emails according 
+
+// for example:- 
+hello@gmail.com
